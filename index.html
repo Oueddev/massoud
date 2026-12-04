@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Massoud Ouédraogo — Développeur web à Ouagadougou</title>
+<meta name="description" content="Sites vitrines, applications et réservation WhatsApp pour les entreprises de Ouagadougou. Livraison rapide, hébergement gratuit la première année.">
+<style>
+:root{--ink:#10131a;--paper:#fbfaf7;--muted:#5d6470;--line:#e3e0d8;--accent:#c8102e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.02em}
+.brand span{color:var(--accent)}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:16px}
+.nav a:hover{color:var(--ink)}
+h1{font-size:clamp(30px,5.4vw,52px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px}
+h2{font-size:clamp(22px,3.4vw,30px);letter-spacing:-.01em;margin:0 0 10px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 14px}
+.hero{padding:64px 0 48px}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:18px}
+.lead{font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:640px}
+.cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:6px;font-weight:600;margin:10px 12px 0 0}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}
+.card p{color:var(--muted);font-size:15px;margin:0}
+.works{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:22px}
+.work{display:block;padding:18px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;color:inherit;transition:.15s}
+.work:hover{border-color:var(--ink);transform:translateY(-2px)}
+.work small{color:var(--muted);display:block;margin-top:4px}
+.steps{counter-reset:s;margin-top:22px}
+.step{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.step b{color:var(--accent);font-size:14px;min-width:26px}
+.note{background:#fff;border-left:3px solid var(--accent);padding:16px 18px;border-radius:0 8px 8px 0;margin-top:20px;color:var(--muted);font-size:15px}
+footer{padding:34px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="brand">Massoud <span>Ouédraogo</span></div>
+<nav><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="wrap hero">
+<span class="kicker">Développeur web · Ouagadougou</span>
+<h1>Un site qui fait venir des clients, livré en quelques jours.</h1>
+<p class="lead">Je conçois et je code le site de votre entreprise : vitrine, réservation, catalogue, application. Je l'héberge, je le maintiens, et je vous montre les résultats sur téléphone avant de vous demander un franc.</p>
+<a class="cta" href="#contact">Demander une maquette gratuite</a>
+<a class="cta ghost" href="#realisations">Voir mes réalisations</a>
+</div>
+
+<section id="services"><div class="wrap">
+<h2>Ce que je fais</h2>
+<p class="lead">Un seul interlocuteur, du premier croquis à la mise en ligne.</p>
+<div class="grid">
+<div class="card"><h3>Site vitrine</h3><p>Présentation, photos, services, tarifs, localisation. Rapide, lisible sur téléphone, prêt à être trouvé sur Google.</p></div>
+<div class="card"><h3>Réservation par WhatsApp</h3><p>Chaque demande arrive directement dans votre WhatsApp, avec le nom, la date et le service choisi. Sans commission.</p></div>
+<div class="card"><h3>Application web</h3><p>Commande, stock, factures, espace client, tableau de bord. Accessible depuis n'importe quel téléphone, sans installation.</p></div>
+<div class="card"><h3>Refonte et visibilité</h3><p>Un site lent ou daté coûte des clients. Je le refais, je corrige la fiche Google et je place les bons mots-clés.</p></div>
+</div>
+</div></section>
+
+<section id="realisations"><div class="wrap">
+<h2>Réalisations</h2>
+<p class="lead">Cinq maquettes d'hôtels et de résidences à Ouagadougou, conçues et mises en ligne sans commande préalable. Chacune a son propre design.</p>
+<div class="works">
+<a class="work" href="https://oueddev.github.io/hotel-hedone/"><b>L'Hédone</b><small>Hôtel · bleu cobalt, cartes blanches</small></a>
+<a class="work" href="https://oueddev.github.io/residence-georges-vi/"><b>Résidence Georges VI</b><small>Appartements · vert forêt et ocre</small></a>
+<a class="work" href="https://oueddev.github.io/residence-a4s/"><b>Résidence A4S</b><small>Résidence · charbon et brique</small></a>
+<a class="work" href="https://oueddev.github.io/ran-hotel-somketa/"><b>RAN Hôtel Somketa</b><small>Hôtel · sable, olive, terracotta</small></a>
+<a class="work" href="https://oueddev.github.io/elite-hotel-ouaga/"><b>Elite Hôtel</b><small>Hôtel · papier, rouge et grille noire</small></a>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Comment ça se passe</h2>
+<div class="steps">
+<div class="step"><b>01</b><div><h3>Une maquette, avant tout engagement</h3><p>Je regarde votre fiche Google, vos concurrents, et je mets en ligne une première version. Vous la regardez sur votre téléphone, sans rien payer.</p></div></div>
+<div class="step"><b>02</b><div><h3>Vos contenus, mes corrections</h3><p>Huit à dix photos, vos tarifs, vos services, le nom du responsable. Je complète, je corrige, vous validez.</p></div></div>
+<div class="step"><b>03</b><div><h3>Mise en ligne et suivi</h3><p>Adresse définitive, formulaire testé, fiche Google mise à jour. Je reste joignable après la livraison.</p></div></div>
+</div>
+<div class="note">Hébergement gratuit la première année. Aucune commission sur vos réservations. Si la maquette ne vous plaît pas, je la retire, sans frais et sans discussion.</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Parlons-en dix minutes</h2>
+<p class="lead">Dites-moi le nom de votre entreprise et ce que vous vendez. Je vous réponds avec une première idée, pas avec un devis à rallonge.</p>
+<a class="cta" href="https://wa.me/22600000000">Écrire sur WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap">Massoud Ouédraogo · Développeur web et mobile · Ouagadougou, Burkina Faso</div></footer>
+</body>
+</html>
