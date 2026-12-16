@@ -4,375 +4,178 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Massoud Ouédraogo — Sites et applications pour entreprises, Ouagadougou</title>
-<meta name="description" content="Développeur à Ouagadougou. Sites vitrines, réservation et commande par WhatsApp, livrés en quelques jours. 26 sites à visiter directement sur cette page.">
-<link rel="canonical" href="https://massoud.pages.dev/">
+<meta name="description" content="Développeur à Ouagadougou. Sites d'hôtels, de commerces et d'institutions, avec réservation et commande par WhatsApp. Aperçu de chaque site directement sur cette page.">
+<link rel="canonical" href="https://massoud-dfy.pages.dev/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#08080b;--panel:#101017;--line:#22222c;--ink:#f4f4f6;--dim:#9a9aa8;--gold:#e8c37a}
+:root{--bg:#fffdfc;--ink:#16090c;--dim:#6c5a60;--line:#f0dcdf;--red:#c8102e;--red2:#e23b52;--soft:#fdf2f3}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
-header{position:sticky;top:0;z-index:40;background:rgba(8,8,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
-.brand{font-family:'Instrument Serif',Georgia,serif;font-size:22px;letter-spacing:.01em}
-.brand em{color:var(--gold);font-style:italic}
-.cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#141008;font-weight:600;font-size:13.5px;padding:10px 18px;border-radius:999px}
-.hero{padding:86px 0 54px;border-bottom:1px solid var(--line)}
-.hero h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(38px,7vw,74px);line-height:1.03;letter-spacing:-.015em;margin:16px 0 20px}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero p.lead{max-width:600px;color:var(--dim);font-size:17px}
-.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-items:center}
-.ghost{border:1px solid var(--line);padding:11px 20px;border-radius:999px;font-size:13.5px;color:var(--ink)}
-.stats{display:flex;flex-wrap:wrap;gap:34px;padding:26px 0}
-.stat b{font-family:'Instrument Serif',Georgia,serif;font-size:32px;font-weight:400;display:block;line-height:1.1}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:40;background:rgba(255,253,252,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:'Instrument Serif',Georgia,serif;font-size:23px}
+.brand em{color:var(--red);font-style:italic}
+.cta{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;font-weight:600;font-size:13.5px;padding:11px 19px;border-radius:999px;box-shadow:0 8px 22px rgba(200,16,46,.22)}
+.hero{padding:82px 0 46px;background:radial-gradient(120% 90% at 85% 0%,#fde7ea 0%,transparent 60%)}
+.hero h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(38px,6.6vw,72px);line-height:1.04;letter-spacing:-.015em;margin:14px 0 20px;max-width:14em}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero p.lead{max-width:590px;color:var(--dim);font-size:17px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-items:center}
+.ghost{border:1px solid var(--line);padding:11px 20px;border-radius:999px;font-size:13.5px;color:var(--ink);background:#fff}
+.stats{display:flex;flex-wrap:wrap;gap:38px;padding:28px 0 6px;border-top:1px solid var(--line);margin-top:44px}
+.stat b{font-family:'Instrument Serif',Georgia,serif;font-size:33px;font-weight:400;display:block;line-height:1.1;color:var(--red)}
 .stat span{font-size:12px;color:var(--dim)}
-section.list{padding:26px 0 70px}
-.filters{display:flex;flex-wrap:wrap;gap:9px;margin:8px 0 26px}
-.chip{border:1px solid var(--line);background:transparent;color:var(--dim);padding:8px 15px;border-radius:999px;font-size:12.5px;font-family:Inter,sans-serif;cursor:pointer;transition:.18s}
-.chip:hover{color:var(--ink);border-color:#3a3a48}
-.chip.on{background:var(--gold);color:#141008;border-color:var(--gold);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-3px);border-color:#3a3a48}
-.thumb{position:relative;aspect-ratio:16/10;background:radial-gradient(120% 120% at 15% 0%,var(--a) 0%,transparent 55%),radial-gradient(120% 130% at 85% 100%,var(--b) 0%,transparent 60%),#0c0c12;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.thumb .mono{position:absolute;top:12px;left:14px;color:rgba(255,255,255,.72)}
-.initials{font-family:'Instrument Serif',Georgia,serif;font-size:52px;color:rgba(255,255,255,.92);letter-spacing:.02em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.play{position:absolute;bottom:12px;right:12px;background:rgba(8,8,11,.72);border:1px solid rgba(255,255,255,.16);color:#fff;font-size:11.5px;padding:6px 12px;border-radius:999px;opacity:0;transform:translateY(4px);transition:.2s}
-.card:hover .play{opacity:1;transform:none}
-.body{padding:16px 17px 19px}
-.cat{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
-.body h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:23px;margin:5px 0 6px;line-height:1.2}
-.desc{font-size:13.5px;color:var(--dim)}
-footer{border-top:1px solid var(--line);padding:36px 0 54px;color:var(--dim);font-size:13.5px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
-#viewer{position:fixed;inset:0;z-index:100;background:rgba(6,6,9,.94);backdrop-filter:blur(6px);display:none;flex-direction:column}
+section.list{padding:40px 0 70px}
+h2.sec{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(26px,3.4vw,36px);margin:34px 0 4px}
+h2.sec:first-of-type{margin-top:6px}
+p.sub{color:var(--dim);font-size:14px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(160,30,50,.13);border-color:#f3c9cf}
+.shot{position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden;border-bottom:1px solid var(--line)}
+.frame{position:absolute;inset:0;overflow:hidden}
+.frame iframe{width:1280px;height:800px;border:0;transform-origin:top left;pointer-events:none;background:#fff}
+.live{position:absolute;bottom:10px;left:10px;background:rgba(255,255,255,.94);border:1px solid var(--line);color:var(--red);font-size:10.5px;font-weight:600;letter-spacing:.04em;padding:5px 10px;border-radius:999px;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.meta{padding:16px 17px 18px}
+.meta h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;margin-bottom:4px}
+.meta p{font-size:13.5px;color:var(--dim)}
+.go{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--red)}
+footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);font-size:13.5px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;background:var(--soft)}
+#viewer{position:fixed;inset:0;z-index:100;background:rgba(22,9,12,.92);backdrop-filter:blur(6px);display:none;flex-direction:column}
 #viewer.open{display:flex}
-#viewer .bar{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);background:#0c0c12}
+#viewer .bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#fff}
 #viewer .bar .name{font-family:'Instrument Serif',Georgia,serif;font-size:19px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#viewer .bar a,#viewer .bar button{font-size:12.5px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-family:Inter,sans-serif}
+#viewer .bar a,#viewer .bar button{font-size:12.5px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-family:Inter,sans-serif}
+#viewer .bar .open{background:var(--red);color:#fff;border-color:var(--red)}
 #viewer iframe{flex:1;width:100%;border:0;background:#fff}
-@media(max-width:600px){.hero{padding:56px 0 38px}.hero h1{font-size:clamp(32px,9vw,46px)}#viewer .bar .name{font-size:16px}}
+@media(max-width:640px){.hero{padding:52px 0 30px}.grid{grid-template-columns:1fr}.stats{gap:24px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <div class="brand">Massoud <em>Ouédraogo</em></div>
-  <a class="cta" href="https://wa.me/22657857714">WhatsApp</a>
+  <a class="cta" href="https://wa.me/22657857714">WhatsApp 57 85 77 14</a>
 </div></header>
 
 <div class="wrap hero">
-  <p class="mono">Ouagadougou · Burkina Faso</p>
-  <h1>Des sites qui <em>remplacent le cahier</em> : réservation, commande et devis par WhatsApp.</h1>
-  <p class="lead">Je conçois et mets en ligne le site de votre entreprise en quelques jours. Maquette offerte d'abord, vous corrigez, puis on publie. Cliquez sur un site ci-dessous : il s'ouvre ici même.</p>
+  <p class="eyebrow">Ouagadougou · Burkina Faso</p>
+  <h1>Des sites qui <em>font venir</em> : réservation et commande par WhatsApp.</h1>
+  <p class="lead">Sites d'hôtels, de commerces et d'institutions, livrés en quelques jours. Survolez ou touchez un site : son aperçu s'affiche ici, et il s'ouvre en grand d'un clic.</p>
   <div class="row">
     <a class="cta" href="https://wa.me/22657857714">Demander une maquette gratuite</a>
-    <a class="ghost" href="#liste">Voir les 26 sites</a>
+    <a class="ghost" href="#hotels">Voir les réalisations</a>
   </div>
-</div>
-
-<div class="wrap">
   <div class="stats">
-    <div class="stat"><b>26</b><span>sites livrés</span></div>
-    <div class="stat"><b>5</b><span>familles de métiers</span></div>
+    <div class="stat"><b>26</b><span>sites en ligne</span></div>
     <div class="stat"><b>48 h</b><span>pour une maquette</span></div>
     <div class="stat"><b>0 F</b><span>tant que vous n'êtes pas convaincu</span></div>
   </div>
 </div>
 
-<section class="list wrap" id="liste">
-  <p class="mono">Réalisations</p>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"><article class="card" data-cat="Plateformes" data-url="https://lmstudio-613.pages.dev/" data-name="LM Studio Zik">
-    <div class="thumb" style="--a:#7c5cff;--b:#22d3ee">
-      <span class="mono">01</span>
-      <span class="initials">LS</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Plateformes</p>
-      <h3>LM Studio Zik</h3>
-      <p class="desc">Générateur de chansons sur mesure, paiement Mobile Money.</p>
-    </div>
-  </article><article class="card" data-cat="Institutions" data-url="https://lycee-departemental-wend-puire.pages.dev/" data-name="Lycée Wend Puire de Saaba">
-    <div class="thumb" style="--a:#f0b429;--b:#ef6c00">
-      <span class="mono">02</span>
-      <span class="initials">LW</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Institutions</p>
-      <h3>Lycée Wend Puire de Saaba</h3>
-      <p class="desc">Site officiel du lycée : actualités, photos, espace de publication.</p>
-    </div>
-  </article><article class="card" data-cat="Institutions" data-url="https://eduquons-ensemble.pages.dev/" data-name="Eduquons Ensemble">
-    <div class="thumb" style="--a:#f0b429;--b:#ef6c00">
-      <span class="mono">03</span>
-      <span class="initials">EE</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Institutions</p>
-      <h3>Eduquons Ensemble</h3>
-      <p class="desc">Site de l'association AEE et de ses dix objectifs.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/hotel-hedone/" data-name="L'Hédone">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">04</span>
-      <span class="initials">L</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>L'Hédone</h3>
-      <p class="desc">Hôtel à Zogona, Ouagadougou. Réservation directe.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/residence-georges-vi/" data-name="Résidence Georges VI">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">05</span>
-      <span class="initials">RG</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Résidence Georges VI</h3>
-      <p class="desc">Résidence à Samandin, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/residence-a4s/" data-name="Résidence A4S">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">06</span>
-      <span class="initials">RA</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Résidence A4S</h3>
-      <p class="desc">Résidence hôtelière à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/elite-hotel-ouaga/" data-name="Elite Hôtel">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">07</span>
-      <span class="initials">EH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Elite Hôtel</h3>
-      <p class="desc">Avenue Yennenga, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/ran-hotel-somketa/" data-name="RAN Hôtel Somketa">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">08</span>
-      <span class="initials">RH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>RAN Hôtel Somketa</h3>
-      <p class="desc">Hôtel à Ouagadougou, présentation et réservation.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/hotel-les-fleurettes/" data-name="Hôtel Les Fleurettes">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">09</span>
-      <span class="initials">HL</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Hôtel Les Fleurettes</h3>
-      <p class="desc">Hôtel à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/royal-beach/" data-name="Royal Beach">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">10</span>
-      <span class="initials">RB</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Royal Beach</h3>
-      <p class="desc">Complexe à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/loumbila-beach/" data-name="Loumbila Beach">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">11</span>
-      <span class="initials">LB</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Loumbila Beach</h3>
-      <p class="desc">Complexe balnéaire au bord du barrage de Loumbila.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/ag-hotel/" data-name="AG Hôtel">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">12</span>
-      <span class="initials">AH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>AG Hôtel</h3>
-      <p class="desc">Hôtel à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/hotel-avenir/" data-name="Hôtel Avenir">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">13</span>
-      <span class="initials">HA</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Hôtel Avenir</h3>
-      <p class="desc">Hôtel à Gounghin, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/villa-tenko/" data-name="Villa Tenko">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">14</span>
-      <span class="initials">VT</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Villa Tenko</h3>
-      <p class="desc">Villa à la Zone du Bois, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/residence-4horizons/" data-name="Résidence 4 Horizons">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">15</span>
-      <span class="initials">RH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Résidence 4 Horizons</h3>
-      <p class="desc">Résidence hôtelière à Bobo-Dioulasso.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/hotel-sana/" data-name="Hôtel Sana">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">16</span>
-      <span class="initials">HS</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>Hôtel Sana</h3>
-      <p class="desc">Hôtel à Pissy, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Hôtellerie" data-url="https://oueddev.github.io/bel-hotel-saaba/" data-name="BEL HÔTEL Saaba">
-    <div class="thumb" style="--a:#0ea5e9;--b:#14b8a6">
-      <span class="mono">17</span>
-      <span class="initials">BH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Hôtellerie</p>
-      <h3>BEL HÔTEL Saaba</h3>
-      <p class="desc">Hôtel à Saaba.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/maison-apsonic/" data-name="Maison Apsonic">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">18</span>
-      <span class="initials">MA</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Maison Apsonic</h3>
-      <p class="desc">Motos et accessoires à Cissin, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/sekou-telecom/" data-name="Sekou Telecom">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">19</span>
-      <span class="initials">ST</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Sekou Telecom</h3>
-      <p class="desc">Téléphonie à Koulouba, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/faso-telecom/" data-name="Faso Telecom">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">20</span>
-      <span class="initials">FT</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Faso Telecom</h3>
-      <p class="desc">Téléphonie à Koulouba, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/sana-accessoires/" data-name="Sana Accessoires">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">21</span>
-      <span class="initials">SA</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Sana Accessoires</h3>
-      <p class="desc">Accessoires à Koulouba, Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/secrets-de-femmes/" data-name="Secrets De Femmes">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">22</span>
-      <span class="initials">SD</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Secrets De Femmes</h3>
-      <p class="desc">Prêt-à-porter à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Commerce" data-url="https://oueddev.github.io/faso-fleurs/" data-name="Faso Fleurs">
-    <div class="thumb" style="--a:#f43f5e;--b:#fb923c">
-      <span class="mono">23</span>
-      <span class="initials">FF</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Commerce</p>
-      <h3>Faso Fleurs</h3>
-      <p class="desc">Fleuriste à Ouagadougou.</p>
-    </div>
-  </article><article class="card" data-cat="Services" data-url="https://oueddev.github.io/pharmacie-hayatt/" data-name="Pharmacie HAYATT">
-    <div class="thumb" style="--a:#22c55e;--b:#84cc16">
-      <span class="mono">24</span>
-      <span class="initials">PH</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Services</p>
-      <h3>Pharmacie HAYATT</h3>
-      <p class="desc">Pharmacie à Belle-Ville, Bobo-Dioulasso.</p>
-    </div>
-  </article><article class="card" data-cat="Services" data-url="https://oueddev.github.io/ssib/" data-name="SSIB">
-    <div class="thumb" style="--a:#22c55e;--b:#84cc16">
-      <span class="mono">25</span>
-      <span class="initials">S</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Services</p>
-      <h3>SSIB</h3>
-      <p class="desc">Sécurité incendie : formation, conseil, installation.</p>
-    </div>
-  </article><article class="card" data-cat="Services" data-url="https://oueddev.github.io/le-nomade/" data-name="Le Nomade">
-    <div class="thumb" style="--a:#22c55e;--b:#84cc16">
-      <span class="mono">26</span>
-      <span class="initials">LN</span>
-      <span class="play">Voir le site</span>
-    </div>
-    <div class="body">
-      <p class="cat">Services</p>
-      <h3>Le Nomade</h3>
-      <p class="desc">Restaurant à la Zone du Bois, Ouagadougou.</p>
-    </div>
-  </article></div>
+<section class="list wrap" id="hotels">
+  <h2 class="sec">Hôtels et résidences à Ouagadougou</h2>
+  <p class="sub">Réservation directe, sans commission.</p>
+  <div class="grid"><article class="card" data-src="https://oueddev.github.io/ag-hotel/" data-name="AG Hotel" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/ag-hotel/" title="Aperçu AG Hotel" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>AG Hotel</h3><p>Ouagadougou · 14 chambres, 4,5 sur 307 avis.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/hotel-avenir/" data-name="Hôtel Avenir" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/hotel-avenir/" title="Aperçu Hôtel Avenir" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Hôtel Avenir</h3><p>Gounghin, Ouagadougou · 3,8 sur 256 avis.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/villa-tenko/" data-name="Villa Tenko" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/villa-tenko/" title="Aperçu Villa Tenko" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Villa Tenko</h3><p>Zone du Bois, Ouagadougou · piscine et restaurant.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/hotel-sana/" data-name="Hôtel Sana" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/hotel-sana/" title="Aperçu Hôtel Sana" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Hôtel Sana</h3><p>Pissy, Ouagadougou · 3,5 sur 149 avis.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/elite-hotel-ouaga/" data-name="Elite Hôtel" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/elite-hotel-ouaga/" title="Aperçu Elite Hôtel" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Elite Hôtel</h3><p>Avenue Yennenga, Ouagadougou · 30 chambres.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/hotel-les-fleurettes/" data-name="Hôtel Les Fleurettes" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/hotel-les-fleurettes/" title="Aperçu Hôtel Les Fleurettes" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Hôtel Les Fleurettes</h3><p>Ouagadougou · 3,9 sur 92 avis.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/hotel-hedone/" data-name="L'Hédone" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/hotel-hedone/" title="Aperçu L'Hédone" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>L'Hédone</h3><p>Zogona, Ouagadougou · 4,7 sur 26 avis.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/residence-georges-vi/" data-name="Résidence Georges VI" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/residence-georges-vi/" title="Aperçu Résidence Georges VI" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Résidence Georges VI</h3><p>Samandin, Ouagadougou · 12 chambres.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/residence-a4s/" data-name="Résidence A4S" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/residence-a4s/" title="Aperçu Résidence A4S" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Résidence A4S</h3><p>Ouagadougou · résidence hôtelière.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/ran-hotel-somketa/" data-name="RAN Hôtel Somketa" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/ran-hotel-somketa/" title="Aperçu RAN Hôtel Somketa" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>RAN Hôtel Somketa</h3><p>Ouagadougou · réservation par WhatsApp.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/royal-beach/" data-name="Royal Beach" data-g="hotel">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/royal-beach/" title="Aperçu Royal Beach" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Royal Beach</h3><p>Ouagadougou · complexe et piscine.</p><span class="go">Visiter le site →</span></div>
+</article></div>
+
+  <h2 class="sec">Autres hôtels et résidences</h2>
+  <p class="sub">Loumbila, Saaba, Bobo-Dioulasso.</p>
+  <div class="grid"><article class="card" data-src="https://oueddev.github.io/loumbila-beach/" data-name="Loumbila Beach" data-g="hotel2">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/loumbila-beach/" title="Aperçu Loumbila Beach" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Loumbila Beach</h3><p>Loumbila · complexe au bord du barrage.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/bel-hotel-saaba/" data-name="BEL HÔTEL Saaba" data-g="hotel2">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/bel-hotel-saaba/" title="Aperçu BEL HÔTEL Saaba" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>BEL HÔTEL Saaba</h3><p>Saaba · hôtel et restaurant.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/residence-4horizons/" data-name="Résidence 4 Horizons" data-g="hotel2">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/residence-4horizons/" title="Aperçu Résidence 4 Horizons" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Résidence 4 Horizons</h3><p>Bobo-Dioulasso · résidence hôtelière.</p><span class="go">Visiter le site →</span></div>
+</article></div>
+
+  <h2 class="sec">Établissement scolaire</h2>
+  <p class="sub">Site public et espace de publication réservé à la direction.</p>
+  <div class="grid"><article class="card" data-src="https://lycee-departemental-wend-puire.pages.dev/" data-name="Lycée Wend Puire de Saaba" data-g="ecole">
+  <div class="shot"><div class="frame"><iframe data-src="https://lycee-departemental-wend-puire.pages.dev/" title="Aperçu Lycée Wend Puire de Saaba" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Lycée Wend Puire de Saaba</h3><p>Site officiel : actualités, photos, publications.</p><span class="go">Visiter le site →</span></div>
+</article></div>
+
+  <h2 class="sec">Commerces, services et associations</h2>
+  <p class="sub">Catalogue, devis et commande par WhatsApp.</p>
+  <div class="grid"><article class="card" data-src="https://oueddev.github.io/maison-apsonic/" data-name="Maison Apsonic" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/maison-apsonic/" title="Aperçu Maison Apsonic" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Maison Apsonic</h3><p>Cissin, Ouagadougou · motos et accessoires.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/sekou-telecom/" data-name="Sekou Telecom" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/sekou-telecom/" title="Aperçu Sekou Telecom" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Sekou Telecom</h3><p>Koulouba, Ouagadougou · téléphonie.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/faso-telecom/" data-name="Faso Telecom" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/faso-telecom/" title="Aperçu Faso Telecom" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Faso Telecom</h3><p>Koulouba, Ouagadougou · téléphonie.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/sana-accessoires/" data-name="Sana Accessoires" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/sana-accessoires/" title="Aperçu Sana Accessoires" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Sana Accessoires</h3><p>Koulouba, Ouagadougou · accessoires.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/secrets-de-femmes/" data-name="Secrets De Femmes" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/secrets-de-femmes/" title="Aperçu Secrets De Femmes" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Secrets De Femmes</h3><p>Ouagadougou · prêt-à-porter.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/faso-fleurs/" data-name="Faso Fleurs" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/faso-fleurs/" title="Aperçu Faso Fleurs" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Faso Fleurs</h3><p>Ouagadougou · fleuriste.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/pharmacie-hayatt/" data-name="Pharmacie HAYATT" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/pharmacie-hayatt/" title="Aperçu Pharmacie HAYATT" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Pharmacie HAYATT</h3><p>Belle-Ville, Bobo-Dioulasso · pharmacie.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/ssib/" data-name="SSIB" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/ssib/" title="Aperçu SSIB" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>SSIB</h3><p>Sécurité incendie : formation, conseil, installation.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://oueddev.github.io/le-nomade/" data-name="Le Nomade" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://oueddev.github.io/le-nomade/" title="Aperçu Le Nomade" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Le Nomade</h3><p>Zone du Bois, Ouagadougou · restaurant.</p><span class="go">Visiter le site →</span></div>
+</article><article class="card" data-src="https://eduquons-ensemble.pages.dev/" data-name="Eduquons Ensemble" data-g="autre">
+  <div class="shot"><div class="frame"><iframe data-src="https://eduquons-ensemble.pages.dev/" title="Aperçu Eduquons Ensemble" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>Eduquons Ensemble</h3><p>Association AEE et ses dix objectifs.</p><span class="go">Visiter le site →</span></div>
+</article></div>
+
+  <h2 class="sec">Mes projets</h2>
+  <p class="sub">Applications que je développe pour moi.</p>
+  <div class="grid"><article class="card" data-src="https://lmstudio-613.pages.dev/" data-name="LM Studio Zik" data-g="moi">
+  <div class="shot"><div class="frame"><iframe data-src="https://lmstudio-613.pages.dev/" title="Aperçu LM Studio Zik" loading="lazy" scrolling="no" tabindex="-1"></iframe></div><span class="live">Aperçu en direct</span></div>
+  <div class="meta"><h3>LM Studio Zik</h3><p>Générateur de chansons sur mesure.</p><span class="go">Visiter le site →</span></div>
+</article></div>
 </section>
 
 <footer class="wrap">
@@ -384,21 +187,41 @@ footer{border-top:1px solid var(--line);padding:36px 0 54px;color:var(--dim);fon
   <div class="bar">
     <span class="name" id="vname"></span>
     <button id="vclose" type="button">Fermer</button>
-    <a id="vopen" href="#" target="_blank" rel="noopener">Plein écran</a>
+    <a class="open" id="vopen" href="#" target="_blank" rel="noopener">Plein écran</a>
   </div>
   <iframe id="vframe" title="Aperçu du site" referrerpolicy="no-referrer"></iframe>
 </div>
 
 <script>
-const cats=['Tous','Hôtellerie','Commerce','Services','Institutions','Plateformes'];
-const f=document.getElementById('filters');
-cats.forEach((c,i)=>{const b=document.createElement('button');b.className='chip'+(i===0?' on':'');b.textContent=c;b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.card').forEach(card=>{card.style.display=(c==='Tous'||card.dataset.cat===c)?'':'none';});};f.appendChild(b);});
-const v=document.getElementById('viewer'),vf=document.getElementById('vframe'),vn=document.getElementById('vname'),vo=document.getElementById('vopen');
-function open(url,name){vn.textContent=name;vo.href=url;vf.src=url;v.classList.add('open');document.body.style.overflow='hidden';}
-function close(){v.classList.remove('open');vf.src='about:blank';document.body.style.overflow='';}
-document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>open(c.dataset.url,c.dataset.name)));
-document.getElementById('vclose').addEventListener('click',close);
-document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+// aperçus réels : chargés seulement quand la carte approche de l'écran
+function fit(frame){
+  var f=frame.querySelector('iframe'); if(!f) return;
+  var s=frame.clientWidth/1280;
+  f.style.transform='scale('+s+')';
+}
+var frames=[].slice.call(document.querySelectorAll('.frame'));
+frames.forEach(fit);
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var f=e.target.querySelector('iframe');
+        if(f && !f.src) f.src=f.dataset.src;
+        fit(e.target);
+        io.unobserve(e.target);
+      }
+    });
+  },{rootMargin:'300px'});
+  frames.forEach(function(f){io.observe(f);});
+}
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){frames.forEach(fit);},150);});
+
+var v=document.getElementById('viewer'),vf=document.getElementById('vframe'),vn=document.getElementById('vname'),vo=document.getElementById('vopen');
+function openSite(url,name){vn.textContent=name;vo.href=url;vf.src=url;v.classList.add('open');document.body.style.overflow='hidden';}
+function closeSite(){v.classList.remove('open');vf.src='about:blank';document.body.style.overflow='';}
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){openSite(c.dataset.src,c.dataset.name);});});
+document.getElementById('vclose').addEventListener('click',closeSite);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeSite();});
 </script>
 </body>
 </html>
