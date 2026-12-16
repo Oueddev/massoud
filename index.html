@@ -53,6 +53,10 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
 #viewer .bar .name{font-family:'Instrument Serif',Georgia,serif;font-size:19px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #viewer .bar a,#viewer .bar button{font-size:12.5px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font-family:Inter,sans-serif}
 #viewer .bar .open{background:var(--red);color:#fff;border-color:var(--red)}
+#viewer .sharebar{display:flex;gap:8px;align-items:center;padding:9px 14px;background:var(--soft);border-bottom:1px solid var(--line)}
+#viewer .sharebar input{flex:1;min-width:0;font-size:12.5px;color:var(--dim);border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-family:Inter,sans-serif}
+#viewer .sharebar button{border:1px solid var(--red);background:var(--red);color:#fff;font-size:12.5px;font-weight:600;padding:9px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;font-family:Inter,sans-serif}
+#viewer .sharebar button.alt{background:#fff;color:var(--red)}
 #viewer iframe{flex:1;width:100%;border:0;background:#fff}
 @media(max-width:640px){.hero{padding:52px 0 30px}.grid{grid-template-columns:1fr}.stats{gap:24px}}
 </style>
@@ -187,7 +191,12 @@ footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);fon
   <div class="bar">
     <span class="name" id="vname"></span>
     <button id="vclose" type="button">Fermer</button>
-    <a class="open" id="vopen" href="#" target="_blank" rel="noopener">Plein écran</a>
+    <a class="open" id="vopen" href="#" target="_blank" rel="noopener">Ouvrir le site</a>
+  </div>
+  <div class="sharebar">
+    <input id="vurl" readonly aria-label="Lien du site">
+    <button id="vcopy" type="button">Copier le lien</button>
+    <button id="vshare" class="alt" type="button">Partager</button>
   </div>
   <iframe id="vframe" title="Aperçu du site" referrerpolicy="no-referrer"></iframe>
 </div>
@@ -217,7 +226,19 @@ if('IntersectionObserver' in window){
 var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){frames.forEach(fit);},150);});
 
 var v=document.getElementById('viewer'),vf=document.getElementById('vframe'),vn=document.getElementById('vname'),vo=document.getElementById('vopen');
-function openSite(url,name){vn.textContent=name;vo.href=url;vf.src=url;v.classList.add('open');document.body.style.overflow='hidden';}
+var vu=document.getElementById('vurl'),vb=document.getElementById('vcopy'),vs=document.getElementById('vshare');
+function openSite(url,name){vn.textContent=name;vo.href=url;vu.value=url;vb.textContent='Copier le lien';vf.src=url;v.classList.add('open');document.body.style.overflow='hidden';}
+vb.addEventListener('click',function(){
+  var url=vu.value;
+  function done(){vb.textContent='Lien copié ✓';setTimeout(function(){vb.textContent='Copier le lien';},2200);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,fallback);}else{fallback();}
+  function fallback(){vu.select();vu.setSelectionRange(0,99999);try{document.execCommand('copy');done();}catch(e){}}
+});
+vs.addEventListener('click',function(){
+  var url=vu.value,name=vn.textContent;
+  if(navigator.share){navigator.share({title:name,text:name,url:url}).catch(function(){});}
+  else{window.open('https://wa.me/?text='+encodeURIComponent(name+' : '+url),'_blank');}
+});
 function closeSite(){v.classList.remove('open');vf.src='about:blank';document.body.style.overflow='';}
 document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){openSite(c.dataset.src,c.dataset.name);});});
 document.getElementById('vclose').addEventListener('click',closeSite);
